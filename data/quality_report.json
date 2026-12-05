@@ -1,6 +1,6 @@
 {
   "total_events": 5000,
-  "with_place": 2681,
+  "with_place": 2679,
   "with_coordinates": 904,
   "coordinate_coverage_pct": 18.1,
   "suspicious_place_values": 0,
@@ -8,33 +8,27 @@
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 572,
+      "events": 571,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
       "region": "Москва и Московская область",
-      "events": 521,
-      "with_coordinates": 130,
+      "events": 536,
+      "with_coordinates": 134,
       "coverage_pct": 25.0
     },
     {
       "region": "Воронежская область",
-      "events": 454,
+      "events": 450,
       "with_coordinates": 214,
-      "coverage_pct": 47.1
+      "coverage_pct": 47.6
     },
     {
       "region": "Краснодарский край",
-      "events": 346,
+      "events": 345,
       "with_coordinates": 116,
-      "coverage_pct": 33.5
-    },
-    {
-      "region": "Нижегородская область",
-      "events": 298,
-      "with_coordinates": 30,
-      "coverage_pct": 10.1
+      "coverage_pct": 33.6
     },
     {
       "region": "Ростовская область",
@@ -43,16 +37,22 @@
       "coverage_pct": 10.9
     },
     {
+      "region": "Нижегородская область",
+      "events": 284,
+      "with_coordinates": 23,
+      "coverage_pct": 8.1
+    },
+    {
       "region": "Калужская область",
-      "events": 233,
-      "with_coordinates": 51,
-      "coverage_pct": 21.9
+      "events": 237,
+      "with_coordinates": 54,
+      "coverage_pct": 22.8
     },
     {
       "region": "Республика Татарстан",
-      "events": 206,
-      "with_coordinates": 95,
-      "coverage_pct": 46.1
+      "events": 200,
+      "with_coordinates": 94,
+      "coverage_pct": 47.0
     },
     {
       "region": "Санкт-Петербург и Ленинградская область",
@@ -62,69 +62,63 @@
     },
     {
       "region": "Смоленская область",
-      "events": 155,
-      "with_coordinates": 30,
-      "coverage_pct": 19.4
-    },
-    {
-      "region": "Орловская область",
-      "events": 154,
-      "with_coordinates": 5,
-      "coverage_pct": 3.2
-    },
-    {
-      "region": "Волгоградская область",
-      "events": 136,
-      "with_coordinates": 12,
-      "coverage_pct": 8.8
-    },
-    {
-      "region": "Тульская область",
-      "events": 132,
-      "with_coordinates": 26,
-      "coverage_pct": 19.7
-    },
-    {
-      "region": "Брянская область",
-      "events": 126,
-      "with_coordinates": 28,
-      "coverage_pct": 22.2
-    },
-    {
-      "region": "Белгородская область",
-      "events": 122,
-      "with_coordinates": 8,
-      "coverage_pct": 6.6
-    },
-    {
-      "region": "Пензенская область",
-      "events": 111,
-      "with_coordinates": 12,
-      "coverage_pct": 10.8
-    },
-    {
-      "region": "Липецкая область",
-      "events": 97,
-      "with_coordinates": 18,
+      "events": 167,
+      "with_coordinates": 31,
       "coverage_pct": 18.6
     },
     {
-      "region": "Саратовская область",
-      "events": 97,
+      "region": "Орловская область",
+      "events": 153,
+      "with_coordinates": 5,
+      "coverage_pct": 3.3
+    },
+    {
+      "region": "Тульская область",
+      "events": 136,
+      "with_coordinates": 28,
+      "coverage_pct": 20.6
+    },
+    {
+      "region": "Волгоградская область",
+      "events": 134,
       "with_coordinates": 12,
-      "coverage_pct": 12.4
+      "coverage_pct": 9.0
+    },
+    {
+      "region": "Брянская область",
+      "events": 130,
+      "with_coordinates": 28,
+      "coverage_pct": 21.5
+    },
+    {
+      "region": "Белгородская область",
+      "events": 125,
+      "with_coordinates": 8,
+      "coverage_pct": 6.4
+    },
+    {
+      "region": "Пензенская область",
+      "events": 107,
+      "with_coordinates": 11,
+      "coverage_pct": 10.3
+    },
+    {
+      "region": "Липецкая область",
+      "events": 96,
+      "with_coordinates": 18,
+      "coverage_pct": 18.8
+    },
+    {
+      "region": "Саратовская область",
+      "events": 93,
+      "with_coordinates": 11,
+      "coverage_pct": 11.8
     },
     {
       "region": "Тверская область",
-      "events": 88,
+      "events": 89,
       "with_coordinates": 10,
-      "coverage_pct": 11.4
-    },
-    {
-      "region": "Тамбовская область",
-      "events": 81,
-      "with_coordinates": 9,
-      "coverage_pct": 11.1
+      "coverage_pct": 11.2
     },
     {
       "region": "Рязанская область",
@@ -133,13 +127,19 @@
       "coverage_pct": 8.9
     },
     {
-      "region": "Самарская область",
-      "events": 58,
+      "region": "Тамбовская область",
+      "events": 76,
+      "with_coordinates": 9,
+      "coverage_pct": 11.8
+    },
+    {
+      "region": "Ульяновская область",
+      "events": 57,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
-      "region": "Ульяновская область",
+      "region": "Самарская область",
       "events": 57,
       "with_coordinates": 0,
       "coverage_pct": 0.0
@@ -163,6 +163,12 @@
       "coverage_pct": 30.8
     },
     {
+      "region": "Ярославская область",
+      "events": 37,
+      "with_coordinates": 2,
+      "coverage_pct": 5.4
+    },
+    {
       "region": "Оренбургская область",
       "events": 37,
       "with_coordinates": 4,
@@ -175,12 +181,6 @@
       "coverage_pct": 0.0
     },
     {
-      "region": "Ярославская область",
-      "events": 36,
-      "with_coordinates": 2,
-      "coverage_pct": 5.6
-    },
-    {
       "region": "Астраханская область",
       "events": 36,
       "with_coordinates": 0,
@@ -188,13 +188,13 @@
     },
     {
       "region": "Вологодская область",
-      "events": 30,
+      "events": 31,
       "with_coordinates": 2,
-      "coverage_pct": 6.7
+      "coverage_pct": 6.5
     },
     {
       "region": "Ивановская область",
-      "events": 20,
+      "events": 21,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
@@ -206,7 +206,7 @@
     },
     {
       "region": "Чувашская Республика",
-      "events": 16,
+      "events": 14,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
