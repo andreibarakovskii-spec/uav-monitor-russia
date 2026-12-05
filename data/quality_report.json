@@ -1,6 +1,6 @@
 {
   "total_events": 5000,
-  "with_place": 2680,
+  "with_place": 2681,
   "with_coordinates": 904,
   "coordinate_coverage_pct": 18.1,
   "suspicious_place_values": 0,
@@ -8,7 +8,7 @@
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 571,
+      "events": 572,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
@@ -20,21 +20,21 @@
     },
     {
       "region": "Воронежская область",
-      "events": 457,
-      "with_coordinates": 215,
-      "coverage_pct": 47.0
+      "events": 454,
+      "with_coordinates": 214,
+      "coverage_pct": 47.1
     },
     {
       "region": "Краснодарский край",
-      "events": 345,
+      "events": 346,
       "with_coordinates": 116,
-      "coverage_pct": 33.6
+      "coverage_pct": 33.5
     },
     {
       "region": "Нижегородская область",
-      "events": 302,
+      "events": 298,
       "with_coordinates": 30,
-      "coverage_pct": 9.9
+      "coverage_pct": 10.1
     },
     {
       "region": "Ростовская область",
@@ -61,22 +61,22 @@
       "coverage_pct": 20.7
     },
     {
+      "region": "Смоленская область",
+      "events": 155,
+      "with_coordinates": 30,
+      "coverage_pct": 19.4
+    },
+    {
       "region": "Орловская область",
       "events": 154,
       "with_coordinates": 5,
       "coverage_pct": 3.2
     },
     {
-      "region": "Смоленская область",
-      "events": 149,
-      "with_coordinates": 27,
-      "coverage_pct": 18.1
-    },
-    {
       "region": "Волгоградская область",
-      "events": 138,
+      "events": 136,
       "with_coordinates": 12,
-      "coverage_pct": 8.7
+      "coverage_pct": 8.8
     },
     {
       "region": "Тульская область",
@@ -86,9 +86,9 @@
     },
     {
       "region": "Брянская область",
-      "events": 125,
-      "with_coordinates": 29,
-      "coverage_pct": 23.2
+      "events": 126,
+      "with_coordinates": 28,
+      "coverage_pct": 22.2
     },
     {
       "region": "Белгородская область",
@@ -98,9 +98,9 @@
     },
     {
       "region": "Пензенская область",
-      "events": 113,
+      "events": 111,
       "with_coordinates": 12,
-      "coverage_pct": 10.6
+      "coverage_pct": 10.8
     },
     {
       "region": "Липецкая область",
@@ -122,9 +122,9 @@
     },
     {
       "region": "Тамбовская область",
-      "events": 85,
-      "with_coordinates": 11,
-      "coverage_pct": 12.9
+      "events": 81,
+      "with_coordinates": 9,
+      "coverage_pct": 11.1
     },
     {
       "region": "Рязанская область",
@@ -133,14 +133,14 @@
       "coverage_pct": 8.9
     },
     {
-      "region": "Ульяновская область",
+      "region": "Самарская область",
       "events": 58,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
-      "region": "Самарская область",
-      "events": 58,
+      "region": "Ульяновская область",
+      "events": 57,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
@@ -152,21 +152,15 @@
     },
     {
       "region": "Новгородская область",
-      "events": 50,
+      "events": 53,
       "with_coordinates": 4,
-      "coverage_pct": 8.0
+      "coverage_pct": 7.5
     },
     {
       "region": "Курская область",
       "events": 39,
       "with_coordinates": 12,
       "coverage_pct": 30.8
-    },
-    {
-      "region": "Астраханская область",
-      "events": 37,
-      "with_coordinates": 0,
-      "coverage_pct": 0.0
     },
     {
       "region": "Оренбургская область",
@@ -182,24 +176,30 @@
     },
     {
       "region": "Ярославская область",
-      "events": 34,
+      "events": 36,
       "with_coordinates": 2,
-      "coverage_pct": 5.9
+      "coverage_pct": 5.6
     },
     {
-      "region": "Вологодская область",
-      "events": 29,
-      "with_coordinates": 2,
-      "coverage_pct": 6.9
-    },
-    {
-      "region": "Владимирская область",
-      "events": 22,
+      "region": "Астраханская область",
+      "events": 36,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
+      "region": "Вологодская область",
+      "events": 30,
+      "with_coordinates": 2,
+      "coverage_pct": 6.7
+    },
+    {
       "region": "Ивановская область",
+      "events": 20,
+      "with_coordinates": 0,
+      "coverage_pct": 0.0
+    },
+    {
+      "region": "Владимирская область",
       "events": 20,
       "with_coordinates": 0,
       "coverage_pct": 0.0
@@ -229,14 +229,14 @@
       "coverage_pct": 0.0
     },
     {
-      "region": "Кабардино-Балкарская Республика",
-      "events": 5,
-      "with_coordinates": 0,
-      "coverage_pct": 0.0
+      "region": "Архангельская область",
+      "events": 8,
+      "with_coordinates": 1,
+      "coverage_pct": 12.5
     },
     {
-      "region": "Архангельская область",
-      "events": 4,
+      "region": "Кабардино-Балкарская Республика",
+      "events": 5,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
