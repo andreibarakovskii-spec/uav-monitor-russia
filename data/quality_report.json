@@ -1,14 +1,14 @@
 {
   "total_events": 5000,
-  "with_place": 2738,
-  "with_coordinates": 873,
-  "coordinate_coverage_pct": 17.5,
+  "with_place": 2735,
+  "with_coordinates": 867,
+  "coordinate_coverage_pct": 17.3,
   "suspicious_place_values": 0,
   "suspicious_examples": [],
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 595,
+      "events": 596,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
@@ -26,15 +26,15 @@
     },
     {
       "region": "Краснодарский край",
-      "events": 343,
-      "with_coordinates": 113,
-      "coverage_pct": 32.9
+      "events": 345,
+      "with_coordinates": 114,
+      "coverage_pct": 33.0
     },
     {
       "region": "Нижегородская область",
-      "events": 311,
-      "with_coordinates": 25,
-      "coverage_pct": 8.0
+      "events": 304,
+      "with_coordinates": 23,
+      "coverage_pct": 7.6
     },
     {
       "region": "Ростовская область",
@@ -50,9 +50,9 @@
     },
     {
       "region": "Калужская область",
-      "events": 223,
+      "events": 225,
       "with_coordinates": 50,
-      "coverage_pct": 22.4
+      "coverage_pct": 22.2
     },
     {
       "region": "Санкт-Петербург и Ленинградская область",
@@ -68,21 +68,21 @@
     },
     {
       "region": "Орловская область",
-      "events": 163,
+      "events": 165,
       "with_coordinates": 5,
-      "coverage_pct": 3.1
+      "coverage_pct": 3.0
+    },
+    {
+      "region": "Брянская область",
+      "events": 131,
+      "with_coordinates": 23,
+      "coverage_pct": 17.6
     },
     {
       "region": "Волгоградская область",
       "events": 130,
       "with_coordinates": 15,
       "coverage_pct": 11.5
-    },
-    {
-      "region": "Брянская область",
-      "events": 124,
-      "with_coordinates": 24,
-      "coverage_pct": 19.4
     },
     {
       "region": "Белгородская область",
@@ -98,9 +98,9 @@
     },
     {
       "region": "Пензенская область",
-      "events": 104,
-      "with_coordinates": 14,
-      "coverage_pct": 13.5
+      "events": 102,
+      "with_coordinates": 13,
+      "coverage_pct": 12.7
     },
     {
       "region": "Тверская область",
@@ -115,16 +115,16 @@
       "coverage_pct": 17.8
     },
     {
-      "region": "Тамбовская область",
-      "events": 78,
-      "with_coordinates": 11,
-      "coverage_pct": 14.1
-    },
-    {
       "region": "Саратовская область",
       "events": 76,
       "with_coordinates": 11,
       "coverage_pct": 14.5
+    },
+    {
+      "region": "Тамбовская область",
+      "events": 73,
+      "with_coordinates": 8,
+      "coverage_pct": 11.0
     },
     {
       "region": "Рязанская область",
