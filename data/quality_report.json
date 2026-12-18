@@ -1,46 +1,46 @@
 {
   "total_events": 5000,
-  "with_place": 2836,
-  "with_coordinates": 875,
-  "coordinate_coverage_pct": 17.5,
+  "with_place": 2837,
+  "with_coordinates": 868,
+  "coordinate_coverage_pct": 17.4,
   "suspicious_place_values": 0,
   "suspicious_examples": [],
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 600,
+      "events": 604,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
       "region": "Москва и Московская область",
-      "events": 518,
+      "events": 515,
       "with_coordinates": 116,
-      "coverage_pct": 22.4
+      "coverage_pct": 22.5
     },
     {
       "region": "Воронежская область",
-      "events": 391,
-      "with_coordinates": 175,
-      "coverage_pct": 44.8
+      "events": 388,
+      "with_coordinates": 173,
+      "coverage_pct": 44.6
     },
     {
       "region": "Краснодарский край",
-      "events": 355,
-      "with_coordinates": 110,
-      "coverage_pct": 31.0
+      "events": 354,
+      "with_coordinates": 106,
+      "coverage_pct": 29.9
     },
     {
       "region": "Нижегородская область",
-      "events": 325,
+      "events": 328,
       "with_coordinates": 21,
-      "coverage_pct": 6.5
+      "coverage_pct": 6.4
     },
     {
       "region": "Ростовская область",
-      "events": 314,
-      "with_coordinates": 45,
-      "coverage_pct": 14.3
+      "events": 310,
+      "with_coordinates": 44,
+      "coverage_pct": 14.2
     },
     {
       "region": "Республика Татарстан",
@@ -50,9 +50,9 @@
     },
     {
       "region": "Калужская область",
-      "events": 215,
+      "events": 213,
       "with_coordinates": 48,
-      "coverage_pct": 22.3
+      "coverage_pct": 22.5
     },
     {
       "region": "Санкт-Петербург и Ленинградская область",
@@ -68,7 +68,7 @@
     },
     {
       "region": "Орловская область",
-      "events": 156,
+      "events": 155,
       "with_coordinates": 4,
       "coverage_pct": 2.6
     },
@@ -80,27 +80,27 @@
     },
     {
       "region": "Брянская область",
-      "events": 120,
+      "events": 121,
       "with_coordinates": 18,
-      "coverage_pct": 15.0
+      "coverage_pct": 14.9
     },
     {
       "region": "Липецкая область",
-      "events": 112,
+      "events": 114,
       "with_coordinates": 31,
-      "coverage_pct": 27.7
+      "coverage_pct": 27.2
     },
     {
       "region": "Тульская область",
-      "events": 111,
+      "events": 109,
       "with_coordinates": 18,
-      "coverage_pct": 16.2
+      "coverage_pct": 16.5
     },
     {
       "region": "Белгородская область",
-      "events": 107,
+      "events": 108,
       "with_coordinates": 9,
-      "coverage_pct": 8.4
+      "coverage_pct": 8.3
     },
     {
       "region": "Тверская область",
@@ -122,15 +122,21 @@
     },
     {
       "region": "Рязанская область",
-      "events": 67,
+      "events": 68,
       "with_coordinates": 7,
-      "coverage_pct": 10.4
+      "coverage_pct": 10.3
     },
     {
       "region": "Саратовская область",
       "events": 67,
       "with_coordinates": 6,
       "coverage_pct": 9.0
+    },
+    {
+      "region": "Ставропольский край",
+      "events": 64,
+      "with_coordinates": 0,
+      "coverage_pct": 0.0
     },
     {
       "region": "Самарская область",
@@ -141,12 +147,6 @@
     {
       "region": "Ульяновская область",
       "events": 61,
-      "with_coordinates": 0,
-      "coverage_pct": 0.0
-    },
-    {
-      "region": "Ставропольский край",
-      "events": 60,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
@@ -164,9 +164,9 @@
     },
     {
       "region": "Курская область",
-      "events": 37,
+      "events": 36,
       "with_coordinates": 7,
-      "coverage_pct": 18.9
+      "coverage_pct": 19.4
     },
     {
       "region": "Карачаево-Черкесская Республика",
@@ -194,9 +194,9 @@
     },
     {
       "region": "Ивановская область",
-      "events": 26,
+      "events": 27,
       "with_coordinates": 2,
-      "coverage_pct": 7.7
+      "coverage_pct": 7.4
     },
     {
       "region": "Владимирская область",
