@@ -14,15 +14,15 @@
     },
     {
       "region": "Москва и Московская область",
-      "events": 508,
-      "with_coordinates": 111,
-      "coverage_pct": 21.9
+      "events": 504,
+      "with_coordinates": 110,
+      "coverage_pct": 21.8
     },
     {
       "region": "Воронежская область",
-      "events": 392,
-      "with_coordinates": 172,
-      "coverage_pct": 43.9
+      "events": 396,
+      "with_coordinates": 173,
+      "coverage_pct": 43.7
     },
     {
       "region": "Краснодарский край",
@@ -32,7 +32,7 @@
     },
     {
       "region": "Нижегородская область",
-      "events": 333,
+      "events": 334,
       "with_coordinates": 21,
       "coverage_pct": 6.3
     },
@@ -56,9 +56,9 @@
     },
     {
       "region": "Санкт-Петербург и Ленинградская область",
-      "events": 181,
+      "events": 180,
       "with_coordinates": 38,
-      "coverage_pct": 21.0
+      "coverage_pct": 21.1
     },
     {
       "region": "Орловская область",
