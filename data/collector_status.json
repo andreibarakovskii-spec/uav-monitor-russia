@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T22:12:55.763576+00:00",
-  "incoming": 100,
+  "updated_at": "2026-12-21T01:19:49.972224+00:00",
+  "incoming": 101,
   "total": 5000,
   "sources": {
     "nn52signal": {
@@ -35,48 +35,48 @@
     },
     "radarrussiia": {
       "ok": true,
-      "events": 15,
+      "events": 16,
       "error": null,
       "configured_region": "Россия",
       "source_type": "national",
       "message_blocks": 20,
       "with_text": 20,
       "with_bpla": 18,
-      "filtered_noise": 3,
-      "parsed": 15,
+      "filtered_noise": 2,
+      "parsed": 16,
       "region_from_channel": 0,
       "place_found": 8,
       "place_geocoded": 0
     },
     "locatorru": {
       "ok": true,
-      "events": 19,
+      "events": 20,
       "error": null,
       "configured_region": "Россия",
       "source_type": "national",
       "message_blocks": 20,
       "with_text": 20,
-      "with_bpla": 19,
+      "with_bpla": 20,
       "filtered_noise": 0,
-      "parsed": 19,
+      "parsed": 20,
       "region_from_channel": 0,
-      "place_found": 9,
-      "place_geocoded": 9
+      "place_found": 1,
+      "place_geocoded": 1
     },
     "vrv_radar": {
       "ok": true,
-      "events": 15,
+      "events": 14,
       "error": null,
       "configured_region": "Россия",
       "source_type": "regional-network",
       "message_blocks": 20,
       "with_text": 20,
       "with_bpla": 17,
-      "filtered_noise": 2,
-      "parsed": 15,
+      "filtered_noise": 3,
+      "parsed": 14,
       "region_from_channel": 0,
-      "place_found": 15,
-      "place_geocoded": 3
+      "place_found": 14,
+      "place_geocoded": 0
     },
     "radar_voronezh": {
       "ok": true,
