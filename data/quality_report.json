@@ -1,22 +1,22 @@
 {
   "total_events": 5000,
-  "with_place": 2915,
-  "with_coordinates": 862,
-  "coordinate_coverage_pct": 17.2,
+  "with_place": 2925,
+  "with_coordinates": 870,
+  "coordinate_coverage_pct": 17.4,
   "suspicious_place_values": 0,
   "suspicious_examples": [],
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 578,
+      "events": 572,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
       "region": "Москва и Московская область",
-      "events": 474,
-      "with_coordinates": 105,
-      "coverage_pct": 22.2
+      "events": 465,
+      "with_coordinates": 102,
+      "coverage_pct": 21.9
     },
     {
       "region": "Воронежская область",
@@ -26,21 +26,21 @@
     },
     {
       "region": "Краснодарский край",
-      "events": 399,
-      "with_coordinates": 114,
-      "coverage_pct": 28.6
+      "events": 411,
+      "with_coordinates": 120,
+      "coverage_pct": 29.2
     },
     {
       "region": "Нижегородская область",
-      "events": 359,
+      "events": 357,
       "with_coordinates": 24,
       "coverage_pct": 6.7
     },
     {
       "region": "Ростовская область",
-      "events": 336,
-      "with_coordinates": 62,
-      "coverage_pct": 18.5
+      "events": 335,
+      "with_coordinates": 63,
+      "coverage_pct": 18.8
     },
     {
       "region": "Республика Татарстан",
@@ -50,27 +50,27 @@
     },
     {
       "region": "Калужская область",
-      "events": 199,
+      "events": 201,
       "with_coordinates": 47,
-      "coverage_pct": 23.6
+      "coverage_pct": 23.4
     },
     {
       "region": "Орловская область",
-      "events": 152,
+      "events": 151,
       "with_coordinates": 4,
       "coverage_pct": 2.6
+    },
+    {
+      "region": "Смоленская область",
+      "events": 131,
+      "with_coordinates": 24,
+      "coverage_pct": 18.3
     },
     {
       "region": "Волгоградская область",
       "events": 128,
       "with_coordinates": 14,
       "coverage_pct": 10.9
-    },
-    {
-      "region": "Смоленская область",
-      "events": 125,
-      "with_coordinates": 22,
-      "coverage_pct": 17.6
     },
     {
       "region": "Санкт-Петербург и Ленинградская область",
@@ -80,9 +80,9 @@
     },
     {
       "region": "Брянская область",
-      "events": 119,
-      "with_coordinates": 24,
-      "coverage_pct": 20.2
+      "events": 120,
+      "with_coordinates": 26,
+      "coverage_pct": 21.7
     },
     {
       "region": "Белгородская область",
@@ -92,9 +92,9 @@
     },
     {
       "region": "Липецкая область",
-      "events": 108,
+      "events": 107,
       "with_coordinates": 30,
-      "coverage_pct": 27.8
+      "coverage_pct": 28.0
     },
     {
       "region": "Тамбовская область",
@@ -104,9 +104,9 @@
     },
     {
       "region": "Тульская область",
-      "events": 101,
+      "events": 100,
       "with_coordinates": 17,
-      "coverage_pct": 16.8
+      "coverage_pct": 17.0
     },
     {
       "region": "Пензенская область",
@@ -139,22 +139,22 @@
       "coverage_pct": 0.0
     },
     {
-      "region": "Рязанская область",
-      "events": 63,
-      "with_coordinates": 7,
-      "coverage_pct": 11.1
-    },
-    {
       "region": "Самарская область",
       "events": 62,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
+      "region": "Рязанская область",
+      "events": 62,
+      "with_coordinates": 7,
+      "coverage_pct": 11.3
+    },
+    {
       "region": "Курская область",
-      "events": 44,
+      "events": 46,
       "with_coordinates": 9,
-      "coverage_pct": 20.5
+      "coverage_pct": 19.6
     },
     {
       "region": "Новгородская область",
@@ -175,16 +175,16 @@
       "coverage_pct": 0.0
     },
     {
-      "region": "Ивановская область",
-      "events": 33,
-      "with_coordinates": 2,
-      "coverage_pct": 6.1
-    },
-    {
       "region": "Вологодская область",
       "events": 32,
       "with_coordinates": 0,
       "coverage_pct": 0.0
+    },
+    {
+      "region": "Ивановская область",
+      "events": 32,
+      "with_coordinates": 2,
+      "coverage_pct": 6.2
     },
     {
       "region": "Ярославская область",
