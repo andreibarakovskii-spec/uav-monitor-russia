@@ -1,6 +1,6 @@
 {
   "total_events": 5000,
-  "with_place": 2947,
+  "with_place": 2946,
   "with_coordinates": 859,
   "coordinate_coverage_pct": 17.2,
   "suspicious_place_values": 0,
@@ -8,13 +8,13 @@
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 563,
+      "events": 565,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
       "region": "Москва и Московская область",
-      "events": 464,
+      "events": 463,
       "with_coordinates": 96,
       "coverage_pct": 20.7
     },
@@ -133,16 +133,16 @@
       "coverage_pct": 5.7
     },
     {
-      "region": "Рязанская область",
-      "events": 61,
-      "with_coordinates": 8,
-      "coverage_pct": 13.1
-    },
-    {
       "region": "Ульяновская область",
       "events": 61,
       "with_coordinates": 0,
       "coverage_pct": 0.0
+    },
+    {
+      "region": "Рязанская область",
+      "events": 60,
+      "with_coordinates": 8,
+      "coverage_pct": 13.3
     },
     {
       "region": "Самарская область",

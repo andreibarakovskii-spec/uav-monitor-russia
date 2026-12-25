@@ -1,5 +1,31 @@
 [
   {
+    "id": "tg-552715c57e6aaf65",
+    "place": "52",
+    "region": null,
+    "source": "@nn52signal",
+    "status": "fix",
+    "published_at": "2026-12-25T12:07:40+00:00",
+    "text": "Дорогие подписчики! \n\nЕсли у вас есть родственники, друзья, знакомые, проживающие в республиках Мордовия, Чувашия, Рязанской, Ивановской, Костромской, Кировской, Владимирской областях просьба сообщить им о нашем канале, помочь подписаться на любую платформу:\n\n✉️ Наш канал в MAX:\n\nhttps://max.ru/nn52signal\n\n✉️ Наш канал в VK:\n\nhttps://vk.com/bpla52\n\n✈️ Наш канал в TG:\n\nhttps://t.me/+QBACWEvslH85YmJi\n\nНам нужно больше свидетелей пролётов вражеских БПЛА! \n\nЗаранее спасибо! 🤝\n\nРаботаем дальше! 🫡",
+    "confirmations": 1,
+    "approximate": true,
+    "source_url": "https://t.me/nn52signal/46948",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "tg-51b20c75e1eb2678",
+    "place": null,
+    "region": null,
+    "source": "@locatorru",
+    "status": "fix",
+    "published_at": "2026-12-25T08:38:28+00:00",
+    "text": "По фиксациям всё чисто. Запусков нет. В случае изменении оперативной обстановки, сообщим. \n\nОжидаем БПЛА ориентировочно после полуночи. \n\n📡Локатор России - @locatorru",
+    "confirmations": 1,
+    "approximate": true,
+    "source_url": "https://t.me/locatorru/100133"
+  },
+  {
     "id": "tg-d1e819c41f500044",
     "place": null,
     "region": null,
@@ -65864,33 +65890,5 @@
     "source_url": "https://t.me/RDFradar/16796",
     "lat": 54.9226,
     "lon": 37.4034
-  },
-  {
-    "id": "tg-c9312d3dbda68da3",
-    "place": "Карта опасностей - radar-vrv.",
-    "region": "Рязанская область",
-    "source": "@vrv_radar",
-    "status": "cancel",
-    "published_at": "2026-11-14T10:53:53+00:00",
-    "text": "Рязанская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "confirmations": 1,
-    "approximate": true,
-    "source_url": "https://t.me/vrv_radar/107792",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "tg-1eb461a6df53191f",
-    "place": "Можайский МО",
-    "region": "Москва и Московская область",
-    "source": "@RDFradar",
-    "status": "fix",
-    "published_at": "2026-11-14T10:17:40+00:00",
-    "text": "Можайский МО\nБПЛА в вашем направлении",
-    "confirmations": 1,
-    "approximate": true,
-    "source_url": "https://t.me/RDFradar/16795",
-    "lat": null,
-    "lon": null
   }
 ]
