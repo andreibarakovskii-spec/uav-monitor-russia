@@ -1,22 +1,22 @@
 {
   "total_events": 5000,
-  "with_place": 2946,
-  "with_coordinates": 859,
+  "with_place": 2945,
+  "with_coordinates": 858,
   "coordinate_coverage_pct": 17.2,
   "suspicious_place_values": 0,
   "suspicious_examples": [],
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 565,
+      "events": 566,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
       "region": "Москва и Московская область",
-      "events": 463,
-      "with_coordinates": 96,
-      "coverage_pct": 20.7
+      "events": 462,
+      "with_coordinates": 95,
+      "coverage_pct": 20.6
     },
     {
       "region": "Воронежская область",

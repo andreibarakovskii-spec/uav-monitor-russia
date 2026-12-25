@@ -1,5 +1,17 @@
 [
   {
+    "id": "tg-8624980a5afe6c9f",
+    "place": null,
+    "region": null,
+    "source": "@locatorru",
+    "status": "fix",
+    "published_at": "2026-12-25T17:30:38+00:00",
+    "text": "По фиксациям всё чисто. Запусков нет. В случае изменении оперативной обстановки, сообщим.   Ожидаем БПЛА ориентировочно после полуночи.   📡Локатор России - @locatorru",
+    "confirmations": 1,
+    "approximate": true,
+    "source_url": "https://t.me/locatorru/100135"
+  },
+  {
     "id": "tg-552715c57e6aaf65",
     "place": "52",
     "region": null,
@@ -65876,19 +65888,5 @@
     "source_url": "https://t.me/vrv_radar/107793",
     "lat": null,
     "lon": null
-  },
-  {
-    "id": "tg-782ee037df7048cf",
-    "place": "Серпухов",
-    "region": "Москва и Московская область",
-    "source": "@RDFradar",
-    "status": "fix",
-    "published_at": "2026-11-14T10:54:33+00:00",
-    "text": "ГО Серпухов\nБПЛА в направлении МО Чехов",
-    "confirmations": 1,
-    "approximate": true,
-    "source_url": "https://t.me/RDFradar/16796",
-    "lat": 54.9226,
-    "lon": 37.4034
   }
 ]
