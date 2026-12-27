@@ -1,7 +1,7 @@
 {
   "total_events": 5000,
-  "with_place": 2949,
-  "with_coordinates": 824,
+  "with_place": 2947,
+  "with_coordinates": 826,
   "coordinate_coverage_pct": 16.5,
   "suspicious_place_values": 0,
   "suspicious_examples": [],
@@ -14,9 +14,9 @@
     },
     {
       "region": "Краснодарский край",
-      "events": 438,
-      "with_coordinates": 125,
-      "coverage_pct": 28.5
+      "events": 445,
+      "with_coordinates": 128,
+      "coverage_pct": 28.8
     },
     {
       "region": "Воронежская область",
@@ -26,21 +26,21 @@
     },
     {
       "region": "Москва и Московская область",
-      "events": 429,
-      "with_coordinates": 84,
-      "coverage_pct": 19.6
+      "events": 417,
+      "with_coordinates": 82,
+      "coverage_pct": 19.7
     },
     {
       "region": "Нижегородская область",
-      "events": 386,
+      "events": 387,
       "with_coordinates": 31,
       "coverage_pct": 8.0
     },
     {
       "region": "Ростовская область",
-      "events": 337,
-      "with_coordinates": 61,
-      "coverage_pct": 18.1
+      "events": 341,
+      "with_coordinates": 66,
+      "coverage_pct": 19.4
     },
     {
       "region": "Республика Татарстан",
@@ -50,9 +50,9 @@
     },
     {
       "region": "Калужская область",
-      "events": 189,
-      "with_coordinates": 38,
-      "coverage_pct": 20.1
+      "events": 188,
+      "with_coordinates": 37,
+      "coverage_pct": 19.7
     },
     {
       "region": "Орловская область",
@@ -98,27 +98,27 @@
     },
     {
       "region": "Волгоградская область",
-      "events": 101,
+      "events": 102,
       "with_coordinates": 6,
       "coverage_pct": 5.9
     },
     {
       "region": "Тульская область",
-      "events": 88,
-      "with_coordinates": 12,
-      "coverage_pct": 13.6
-    },
-    {
-      "region": "Тверская область",
-      "events": 84,
-      "with_coordinates": 6,
-      "coverage_pct": 7.1
+      "events": 86,
+      "with_coordinates": 10,
+      "coverage_pct": 11.6
     },
     {
       "region": "Ставропольский край",
       "events": 82,
       "with_coordinates": 0,
       "coverage_pct": 0.0
+    },
+    {
+      "region": "Тверская область",
+      "events": 82,
+      "with_coordinates": 5,
+      "coverage_pct": 6.1
     },
     {
       "region": "Пензенская область",
@@ -134,7 +134,7 @@
     },
     {
       "region": "Ульяновская область",
-      "events": 57,
+      "events": 60,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
@@ -242,7 +242,7 @@
     },
     {
       "region": "Запорожская область",
-      "events": 2,
+      "events": 3,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     }
