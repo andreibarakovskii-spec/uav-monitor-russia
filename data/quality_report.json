@@ -1,46 +1,46 @@
 {
   "total_events": 5000,
   "with_place": 2960,
-  "with_coordinates": 833,
+  "with_coordinates": 834,
   "coordinate_coverage_pct": 16.7,
   "suspicious_place_values": 0,
   "suspicious_examples": [],
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 598,
+      "events": 599,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
       "region": "Москва и Московская область",
-      "events": 449,
-      "with_coordinates": 90,
+      "events": 441,
+      "with_coordinates": 88,
       "coverage_pct": 20.0
     },
     {
       "region": "Воронежская область",
-      "events": 430,
-      "with_coordinates": 172,
+      "events": 432,
+      "with_coordinates": 173,
       "coverage_pct": 40.0
     },
     {
       "region": "Краснодарский край",
-      "events": 411,
-      "with_coordinates": 113,
-      "coverage_pct": 27.5
+      "events": 419,
+      "with_coordinates": 119,
+      "coverage_pct": 28.4
     },
     {
       "region": "Нижегородская область",
-      "events": 388,
+      "events": 387,
       "with_coordinates": 32,
-      "coverage_pct": 8.2
+      "coverage_pct": 8.3
     },
     {
       "region": "Ростовская область",
-      "events": 335,
+      "events": 337,
       "with_coordinates": 63,
-      "coverage_pct": 18.8
+      "coverage_pct": 18.7
     },
     {
       "region": "Республика Татарстан",
@@ -50,13 +50,13 @@
     },
     {
       "region": "Калужская область",
-      "events": 198,
-      "with_coordinates": 47,
-      "coverage_pct": 23.7
+      "events": 195,
+      "with_coordinates": 44,
+      "coverage_pct": 22.6
     },
     {
       "region": "Орловская область",
-      "events": 151,
+      "events": 149,
       "with_coordinates": 2,
       "coverage_pct": 1.3
     },
@@ -73,40 +73,46 @@
       "coverage_pct": 15.3
     },
     {
+      "region": "Белгородская область",
+      "events": 120,
+      "with_coordinates": 11,
+      "coverage_pct": 9.2
+    },
+    {
       "region": "Брянская область",
       "events": 119,
       "with_coordinates": 28,
       "coverage_pct": 23.5
     },
     {
-      "region": "Белгородская область",
-      "events": 119,
-      "with_coordinates": 11,
-      "coverage_pct": 9.2
-    },
-    {
       "region": "Липецкая область",
-      "events": 110,
+      "events": 112,
       "with_coordinates": 29,
-      "coverage_pct": 26.4
+      "coverage_pct": 25.9
     },
     {
       "region": "Тамбовская область",
-      "events": 108,
+      "events": 107,
       "with_coordinates": 13,
-      "coverage_pct": 12.0
+      "coverage_pct": 12.1
     },
     {
       "region": "Волгоградская область",
-      "events": 99,
+      "events": 101,
       "with_coordinates": 6,
-      "coverage_pct": 6.1
+      "coverage_pct": 5.9
     },
     {
       "region": "Тульская область",
-      "events": 89,
+      "events": 88,
       "with_coordinates": 12,
-      "coverage_pct": 13.5
+      "coverage_pct": 13.6
+    },
+    {
+      "region": "Ставропольский край",
+      "events": 84,
+      "with_coordinates": 0,
+      "coverage_pct": 0.0
     },
     {
       "region": "Тверская область",
@@ -115,16 +121,10 @@
       "coverage_pct": 7.1
     },
     {
-      "region": "Ставропольский край",
-      "events": 81,
-      "with_coordinates": 0,
-      "coverage_pct": 0.0
-    },
-    {
       "region": "Пензенская область",
-      "events": 77,
+      "events": 75,
       "with_coordinates": 14,
-      "coverage_pct": 18.2
+      "coverage_pct": 18.7
     },
     {
       "region": "Саратовская область",
@@ -133,16 +133,16 @@
       "coverage_pct": 5.6
     },
     {
-      "region": "Рязанская область",
-      "events": 59,
-      "with_coordinates": 8,
-      "coverage_pct": 13.6
-    },
-    {
       "region": "Ульяновская область",
       "events": 57,
       "with_coordinates": 0,
       "coverage_pct": 0.0
+    },
+    {
+      "region": "Рязанская область",
+      "events": 56,
+      "with_coordinates": 7,
+      "coverage_pct": 12.5
     },
     {
       "region": "Самарская область",
