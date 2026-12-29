@@ -1,5 +1,19 @@
 [
   {
+    "id": "tg-d8a5e4d7d03978f4",
+    "place": "Брянск",
+    "region": "Брянская область",
+    "source": "@locatorru",
+    "status": "alert",
+    "published_at": "2026-12-28T23:35:32+00:00",
+    "text": "Глинищево, Супонево, Выгоничи, Брянск, Большое Полпино и близлежащие, Брянская область - опасность по БПЛА сохраняется. \n\n📡Локатор России - @locatorru",
+    "confirmations": 1,
+    "approximate": true,
+    "source_url": "https://t.me/locatorru/100697",
+    "lat": 53.2521,
+    "lon": 34.3717
+  },
+  {
     "id": "tg-b8846f8cfe7205f6",
     "place": "Не исключено",
     "region": null,
@@ -65896,17 +65910,5 @@
     "source_url": "https://t.me/vrv_radar/108561",
     "lat": 54.5138,
     "lon": 36.2612
-  },
-  {
-    "id": "tg-e1d46e41a42366b9",
-    "place": null,
-    "region": "Нижегородская область",
-    "source": "@nn52signal",
-    "status": "fix",
-    "published_at": "2026-11-16T16:13:27+00:00",
-    "text": "⚡️ От государственной границы пошло движение БПЛА в направлении центральных тыловых регионов.",
-    "confirmations": 1,
-    "approximate": true,
-    "source_url": "https://t.me/nn52signal/46189"
   }
 ]
