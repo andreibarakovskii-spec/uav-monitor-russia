@@ -1,5 +1,29 @@
 [
   {
+    "id": "tg-f0560d9b8b292dec",
+    "place": null,
+    "region": null,
+    "source": "@locatorru",
+    "status": "fix",
+    "published_at": "2026-12-31T10:40:26+00:00",
+    "text": "По приграничным районам Белгородской области - активность FPV-дронов. \n\nЛДНР - активность БПЛА. \n\nПриграничные районы Брянской и Курской областей - будьте бдительны! Возможно вылеты FPV. \n\n📡Локатор России - @locatorru",
+    "confirmations": 1,
+    "approximate": true,
+    "source_url": "https://t.me/locatorru/101012"
+  },
+  {
+    "id": "tg-3c7e5115f323d5f5",
+    "place": null,
+    "region": null,
+    "source": "@locatorru",
+    "status": "fix",
+    "published_at": "2026-12-31T10:34:56+00:00",
+    "text": "ЛНР, ДНР - активность БПЛА самолетного типа, в том числе БПЛА «Хорнет».\n\n📡Локатор России - @locatorru",
+    "confirmations": 1,
+    "approximate": true,
+    "source_url": "https://t.me/locatorru/101010"
+  },
+  {
     "id": "tg-384ec945be84bf18",
     "place": null,
     "region": null,
@@ -65870,31 +65894,5 @@
     "confirmations": 1,
     "approximate": true,
     "source_url": "https://t.me/locatorru/95638"
-  },
-  {
-    "id": "tg-b842c63f2762aa4b",
-    "place": "Воронеж",
-    "region": "Воронежская область",
-    "source": "@radar_voronezh",
-    "status": "cancel",
-    "published_at": "2026-11-17T06:25:02+00:00",
-    "text": "Воронежская область \nОтбой опасности по БПЛА\n\n❗️Радар Воронеж - @radar_voronezh\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "confirmations": 1,
-    "approximate": true,
-    "source_url": "https://t.me/radar_voronezh/8622",
-    "lat": 51.6608,
-    "lon": 39.2003
-  },
-  {
-    "id": "tg-831922c0bfd9166f",
-    "place": null,
-    "region": "Краснодарский край",
-    "source": "@vrv_radar",
-    "status": "cancel",
-    "published_at": "2026-11-17T06:20:53+00:00",
-    "text": "Краснодарский край\nОтбой опасности по БПЛА",
-    "confirmations": 1,
-    "approximate": true,
-    "source_url": "https://t.me/vrv_radar/109160"
   }
 ]

@@ -1,28 +1,28 @@
 {
   "total_events": 5000,
-  "with_place": 2949,
-  "with_coordinates": 843,
-  "coordinate_coverage_pct": 16.9,
+  "with_place": 2948,
+  "with_coordinates": 842,
+  "coordinate_coverage_pct": 16.8,
   "suspicious_place_values": 0,
   "suspicious_examples": [],
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 595,
+      "events": 597,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
       "region": "Краснодарский край",
-      "events": 501,
+      "events": 500,
       "with_coordinates": 150,
-      "coverage_pct": 29.9
+      "coverage_pct": 30.0
     },
     {
       "region": "Воронежская область",
-      "events": 453,
-      "with_coordinates": 174,
-      "coverage_pct": 38.4
+      "events": 452,
+      "with_coordinates": 173,
+      "coverage_pct": 38.3
     },
     {
       "region": "Нижегородская область",
