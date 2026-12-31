@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T22:31:20.894523+00:00",
-  "incoming": 49,
+  "updated_at": "2026-12-31T03:07:12.512578+00:00",
+  "incoming": 54,
   "total": 5000,
   "sources": {
     "nn52signal": {
@@ -35,17 +35,17 @@
     },
     "radarrussiia": {
       "ok": true,
-      "events": 7,
+      "events": 8,
       "error": null,
       "configured_region": "Россия",
       "source_type": "national",
       "message_blocks": 20,
       "with_text": 20,
-      "with_bpla": 8,
+      "with_bpla": 9,
       "filtered_noise": 1,
-      "parsed": 7,
+      "parsed": 8,
       "region_from_channel": 0,
-      "place_found": 1,
+      "place_found": 2,
       "place_geocoded": 0
     },
     "locatorru": {
@@ -65,33 +65,33 @@
     },
     "vrv_radar": {
       "ok": true,
-      "events": 11,
+      "events": 14,
       "error": null,
       "configured_region": "Россия",
       "source_type": "regional-network",
       "message_blocks": 20,
       "with_text": 20,
-      "with_bpla": 11,
+      "with_bpla": 14,
       "filtered_noise": 0,
-      "parsed": 11,
+      "parsed": 14,
       "region_from_channel": 0,
-      "place_found": 11,
+      "place_found": 13,
       "place_geocoded": 2
     },
     "radar_voronezh": {
       "ok": true,
-      "events": 5,
+      "events": 6,
       "error": null,
       "configured_region": "Воронежская область",
       "source_type": "regional",
       "message_blocks": 20,
       "with_text": 20,
-      "with_bpla": 6,
+      "with_bpla": 7,
       "filtered_noise": 1,
-      "parsed": 5,
+      "parsed": 6,
       "region_from_channel": 0,
-      "place_found": 4,
-      "place_geocoded": 4
+      "place_found": 5,
+      "place_geocoded": 5
     },
     "radar_peterburg": {
       "ok": true,
