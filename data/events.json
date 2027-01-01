@@ -1,5 +1,45 @@
 [
   {
+    "id": "tg-8c8d3309e2639241",
+    "place": null,
+    "region": "Белгородская область",
+    "source": "@locatorru",
+    "status": "fix",
+    "published_at": "2027-01-01T05:41:25+00:00",
+    "text": "Соболевка, Уразово, Валуйский район, Белгородская область - активность БПЛА противника. \n\n📡Локатор России - @locatorru",
+    "confirmations": 1,
+    "approximate": true,
+    "source_url": "https://t.me/locatorru/101025"
+  },
+  {
+    "id": "tg-69c03252086171db",
+    "place": "Курск",
+    "region": "Курская область",
+    "source": "@locatorru",
+    "status": "alert",
+    "published_at": "2027-01-01T05:36:16+00:00",
+    "text": "г.Курск и район, Курская область - опасность по БПЛА.   📡Локатор России - @locatorru",
+    "confirmations": 1,
+    "approximate": true,
+    "source_url": "https://t.me/locatorru/101024",
+    "lat": 51.7304,
+    "lon": 36.1926
+  },
+  {
+    "id": "tg-66658c605a35a39e",
+    "place": "Курск",
+    "region": "Курская область",
+    "source": "@locatorru",
+    "status": "alert",
+    "published_at": "2027-01-01T05:26:19+00:00",
+    "text": "г.Курск и район, Курская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "confirmations": 1,
+    "approximate": true,
+    "source_url": "https://t.me/locatorru/101023",
+    "lat": 51.7304,
+    "lon": 36.1926
+  },
+  {
     "id": "tg-f26b3d2e541132ce",
     "place": "Продолжаем следить за оперативной обстановкой.",
     "region": null,
@@ -65854,45 +65894,5 @@
     "confirmations": 1,
     "approximate": true,
     "source_url": "https://t.me/radarrussiia/103507"
-  },
-  {
-    "id": "tg-24f8f5f608ecdb99",
-    "place": null,
-    "region": "Республика Татарстан",
-    "source": "@tatalert",
-    "status": "cancel",
-    "published_at": "2026-11-17T06:32:10+00:00",
-    "text": "Республика Татарстан\nОтбой опасности по БПЛА\n\nРАДАР ТАТАРСТАН | Подписаться",
-    "confirmations": 1,
-    "approximate": true,
-    "source_url": "https://t.me/tatalert/2828"
-  },
-  {
-    "id": "tg-95b7a1e90df8f1ae",
-    "place": "Казань",
-    "region": "Республика Татарстан",
-    "source": "@radar_tatarstann",
-    "status": "cancel",
-    "published_at": "2026-11-17T06:30:30+00:00",
-    "text": "Республика Татарстан\nОтбой опасности по БПЛА\n\n❗️Радар Казань - @radar_tatarstann\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "confirmations": 1,
-    "approximate": true,
-    "source_url": "https://t.me/radar_tatarstann/2709",
-    "lat": 55.7961,
-    "lon": 49.1064
-  },
-  {
-    "id": "tg-2091f7d8c0693c60",
-    "place": "Отмена сигнала",
-    "region": "Нижегородская область",
-    "source": "@nn52signal",
-    "status": "cancel",
-    "published_at": "2026-11-17T06:30:00+00:00",
-    "text": "🟢 ВНИМАНИЕ!\n\nНижегородская область\nОтмена сигнала\n\"ОПАСНОСТЬ АТАКИ БПЛА\".\n\n@nn52signal",
-    "confirmations": 1,
-    "approximate": true,
-    "source_url": "https://t.me/nn52signal/46202",
-    "lat": null,
-    "lon": null
   }
 ]

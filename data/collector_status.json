@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:10:33.395329+00:00",
+  "updated_at": "2027-01-01T06:59:43.007179+00:00",
   "incoming": 48,
   "total": 5000,
   "sources": {
@@ -60,8 +60,8 @@
       "filtered_noise": 0,
       "parsed": 9,
       "region_from_channel": 0,
-      "place_found": 2,
-      "place_geocoded": 0
+      "place_found": 4,
+      "place_geocoded": 2
     },
     "vrv_radar": {
       "ok": true,

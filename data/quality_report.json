@@ -1,8 +1,8 @@
 {
   "total_events": 5000,
   "with_place": 2948,
-  "with_coordinates": 842,
-  "coordinate_coverage_pct": 16.8,
+  "with_coordinates": 843,
+  "coordinate_coverage_pct": 16.9,
   "suspicious_place_values": 0,
   "suspicious_examples": [],
   "region_quality": [
@@ -26,7 +26,7 @@
     },
     {
       "region": "Нижегородская область",
-      "events": 374,
+      "events": 373,
       "with_coordinates": 30,
       "coverage_pct": 8.0
     },
@@ -44,8 +44,8 @@
     },
     {
       "region": "Республика Татарстан",
-      "events": 207,
-      "with_coordinates": 93,
+      "events": 205,
+      "with_coordinates": 92,
       "coverage_pct": 44.9
     },
     {
@@ -80,9 +80,9 @@
     },
     {
       "region": "Белгородская область",
-      "events": 120,
+      "events": 121,
       "with_coordinates": 11,
-      "coverage_pct": 9.2
+      "coverage_pct": 9.1
     },
     {
       "region": "Липецкая область",
@@ -133,16 +133,16 @@
       "coverage_pct": 4.3
     },
     {
+      "region": "Курская область",
+      "events": 56,
+      "with_coordinates": 13,
+      "coverage_pct": 23.2
+    },
+    {
       "region": "Рязанская область",
       "events": 55,
       "with_coordinates": 7,
       "coverage_pct": 12.7
-    },
-    {
-      "region": "Курская область",
-      "events": 54,
-      "with_coordinates": 11,
-      "coverage_pct": 20.4
     },
     {
       "region": "Ульяновская область",
