@@ -8,7 +8,7 @@
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 600,
+      "events": 601,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
@@ -62,9 +62,9 @@
     },
     {
       "region": "Брянская область",
-      "events": 135,
+      "events": 134,
       "with_coordinates": 36,
-      "coverage_pct": 26.7
+      "coverage_pct": 26.9
     },
     {
       "region": "Санкт-Петербург и Ленинградская область",
