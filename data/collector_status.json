@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T16:38:07.621205+00:00",
-  "incoming": 63,
+  "updated_at": "2027-01-02T21:14:36.786394+00:00",
+  "incoming": 61,
   "total": 5000,
   "sources": {
     "nn52signal": {
@@ -26,8 +26,8 @@
       "source_type": "regional",
       "message_blocks": 20,
       "with_text": 20,
-      "with_bpla": 9,
-      "filtered_noise": 3,
+      "with_bpla": 8,
+      "filtered_noise": 2,
       "parsed": 6,
       "region_from_channel": 0,
       "place_found": 6,
@@ -65,17 +65,17 @@
     },
     "vrv_radar": {
       "ok": true,
-      "events": 11,
+      "events": 9,
       "error": null,
       "configured_region": "Россия",
       "source_type": "regional-network",
       "message_blocks": 20,
       "with_text": 20,
-      "with_bpla": 12,
-      "filtered_noise": 1,
-      "parsed": 11,
+      "with_bpla": 11,
+      "filtered_noise": 2,
+      "parsed": 9,
       "region_from_channel": 0,
-      "place_found": 7,
+      "place_found": 5,
       "place_geocoded": 0
     },
     "radar_voronezh": {
@@ -131,8 +131,8 @@
       "source_type": "regional",
       "message_blocks": 20,
       "with_text": 20,
-      "with_bpla": 4,
-      "filtered_noise": 2,
+      "with_bpla": 2,
+      "filtered_noise": 0,
       "parsed": 2,
       "region_from_channel": 2,
       "place_found": 2,

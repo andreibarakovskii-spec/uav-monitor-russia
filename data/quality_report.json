@@ -1,22 +1,22 @@
 {
   "total_events": 5000,
-  "with_place": 2968,
-  "with_coordinates": 852,
+  "with_place": 2960,
+  "with_coordinates": 850,
   "coordinate_coverage_pct": 17.0,
   "suspicious_place_values": 0,
   "suspicious_examples": [],
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 602,
+      "events": 603,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
       "region": "Краснодарский край",
-      "events": 474,
-      "with_coordinates": 139,
-      "coverage_pct": 29.3
+      "events": 466,
+      "with_coordinates": 135,
+      "coverage_pct": 29.0
     },
     {
       "region": "Воронежская область",
@@ -26,7 +26,7 @@
     },
     {
       "region": "Нижегородская область",
-      "events": 379,
+      "events": 378,
       "with_coordinates": 30,
       "coverage_pct": 7.9
     },
@@ -56,9 +56,9 @@
     },
     {
       "region": "Орловская область",
-      "events": 158,
+      "events": 160,
       "with_coordinates": 2,
-      "coverage_pct": 1.3
+      "coverage_pct": 1.2
     },
     {
       "region": "Брянская область",
@@ -74,9 +74,9 @@
     },
     {
       "region": "Белгородская область",
-      "events": 127,
+      "events": 130,
       "with_coordinates": 11,
-      "coverage_pct": 8.7
+      "coverage_pct": 8.5
     },
     {
       "region": "Смоленская область",
@@ -133,16 +133,16 @@
       "coverage_pct": 4.3
     },
     {
+      "region": "Курская область",
+      "events": 62,
+      "with_coordinates": 16,
+      "coverage_pct": 25.8
+    },
+    {
       "region": "Рязанская область",
       "events": 61,
       "with_coordinates": 9,
       "coverage_pct": 14.8
-    },
-    {
-      "region": "Курская область",
-      "events": 59,
-      "with_coordinates": 14,
-      "coverage_pct": 23.7
     },
     {
       "region": "Ульяновская область",
