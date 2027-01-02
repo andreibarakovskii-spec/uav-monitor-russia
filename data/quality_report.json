@@ -1,32 +1,32 @@
 {
   "total_events": 5000,
-  "with_place": 2967,
-  "with_coordinates": 851,
+  "with_place": 2968,
+  "with_coordinates": 852,
   "coordinate_coverage_pct": 17.0,
   "suspicious_place_values": 0,
   "suspicious_examples": [],
   "region_quality": [
     {
       "region": "Без региона",
-      "events": 605,
+      "events": 602,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
     {
       "region": "Краснодарский край",
-      "events": 477,
+      "events": 474,
       "with_coordinates": 139,
-      "coverage_pct": 29.1
+      "coverage_pct": 29.3
     },
     {
       "region": "Воронежская область",
-      "events": 454,
-      "with_coordinates": 175,
-      "coverage_pct": 38.5
+      "events": 464,
+      "with_coordinates": 176,
+      "coverage_pct": 37.9
     },
     {
       "region": "Нижегородская область",
-      "events": 378,
+      "events": 379,
       "with_coordinates": 30,
       "coverage_pct": 7.9
     },
@@ -62,9 +62,9 @@
     },
     {
       "region": "Брянская область",
-      "events": 136,
+      "events": 135,
       "with_coordinates": 40,
-      "coverage_pct": 29.4
+      "coverage_pct": 29.6
     },
     {
       "region": "Санкт-Петербург и Ленинградская область",
@@ -104,7 +104,7 @@
     },
     {
       "region": "Ставропольский край",
-      "events": 97,
+      "events": 93,
       "with_coordinates": 0,
       "coverage_pct": 0.0
     },
